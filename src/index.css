@@ -22,3 +22,18 @@
 ::-webkit-scrollbar-thumb:hover {
   background: #555; 
 }
+
+@keyframes whatsappPulse {
+  0% {
+    opacity: 0.45;
+    transform: scale(1);
+  }
+  70% {
+    opacity: 0;
+    transform: scale(1.75);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.75);
+  }
+}

@@ -13,7 +13,7 @@ export const Footer: React.FC = () => {
               href={link.href}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all duration-300"
+              className="w-10 h-10 rounded-lg bg-white/5 flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all duration-300"
               aria-label={link.label}
             >
               <link.icon size={20} />
@@ -21,7 +21,7 @@ export const Footer: React.FC = () => {
           ))}
         </div>
         <p className="text-gray-500 text-sm">
-          © {new Date().getFullYear()} Muhammed Miqdad. All rights reserved. Built with React & Gemini AI.
+          Copyright {new Date().getFullYear()} Muhammed Miqdad. All rights reserved. Built with React and Gemini AI.
         </p>
       </div>
     </footer>

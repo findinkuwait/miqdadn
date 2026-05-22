@@ -23,6 +23,9 @@ const ScrollToTop = () => {
 const HomePage = () => (
   <>
     <Hero />
+    <Suspense fallback={<div className="min-h-[50vh] flex items-center justify-center">Loading Services...</div>}>
+      <Services />
+    </Suspense>
     <TechnicalArsenal />
     <Suspense fallback={<div className="min-h-[50vh] flex items-center justify-center">Loading Projects...</div>}>
       <Projects />
